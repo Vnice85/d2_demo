@@ -1,0 +1,5 @@
+{
+  "name": "D2 Architect Flow",
+  "description": "A D2 DSL layout generator that maps coordinates to an interactive React Flow canvas.",
+  "requestFramePermissions": []
+}
